@@ -23551,7 +23551,399 @@
       "transliteration": "PENCEREMDEKI SICAK IŞIK BILE IYI GELIYOR.",
       "category": "Happiness",
       "generated_at": "2026-11-28T02:12:05.725040"
+    },
+    {
+      "english": "I’m ready to forgive, truly.",
+      "turkish": "Sana gerçekten affetmeye hazırım.",
+      "transliteration": "SANA GERÇEKTEN AFFETMEYE HAZIRIM.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Let’s drop it for tonight.",
+      "turkish": "Bugünlük bunu bırakıp geçelim.",
+      "transliteration": "BUGÜNLÜK BUNU BIRAKIP GEÇELİM.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I won’t keep score anymore.",
+      "turkish": "Artık puan tutmayacağım.",
+      "transliteration": "ARTIK PUAN TUTMAYACAĞIM.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I’m choosing forgiveness over revenge.",
+      "turkish": "İntikam yerine affı seçiyorum.",
+      "transliteration": "İNTİKAM YERİNE AFFI SEÇİYORUM.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "You hurt me, but I’m letting go.",
+      "turkish": "Bana acı verdin, ama bırakıyorum.",
+      "transliteration": "BANA ACI VERDİN, AMA BIRAKIYORUM.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Thanks for taking responsibility.",
+      "turkish": "Sorumluluk almanı takdir ediyorum.",
+      "transliteration": "SORUMLULUK ALMANI TAKDİR EDİYORUM.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Can we heal without fighting?",
+      "turkish": "Kavga etmeden iyileşebilir miyiz?",
+      "transliteration": "KAVGA ETMEDEN İYİLEŞEBİLİR MİYİZ?",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Can we talk about house rules?",
+      "turkish": "Ev kurallarını konuşabilir miyiz, lütfen?",
+      "transliteration": "Ev KU-RAL-la-rı-nı ko-nuşa-BİLİR mi-yiz LÜF-EN",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I’ll wash the dishes after dinner.",
+      "turkish": "Yemekten sonra bulaşıkları ben yıkarım.",
+      "transliteration": "YE-MEK-ten SON-ra bu-la-şık-LA-RI ben YI-ka-rım",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Let’s plan a family movie night.",
+      "turkish": "Bir aile film gecesi planlayalım.",
+      "transliteration": "Bir Aİ-le film GE-ce-si plan-la-ya-LIM",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "We need more quiet time tonight.",
+      "turkish": "Bugün akşam daha fazla sessizliğe ihtiyacımız var.",
+      "transliteration": "BU-gün ak-şam da-ha FA-zla ses-SİZ-li-ğe ihti-ya-cı-mız var",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Your mom texted me, thank you.",
+      "turkish": "Annen bana yazdı, teşekkür ederim.",
+      "transliteration": "AN-nen ba-na YA-zdı, te-şek-kür e-de-rim",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I made room for everyone at home.",
+      "turkish": "Evde herkes için yer açtım.",
+      "transliteration": "Ev-de HER-kes i-ÇİN yer AÇ-tım",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "We’ll eat together, no rush.",
+      "turkish": "Birlikte yiyeceğiz, acele yok.",
+      "transliteration": "Bir-LİK-te yi-ye-ce-ğiz, a-CE-le yok",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Is there a minibar in the room?",
+      "turkish": "Odada minibar var mı?",
+      "transliteration": "OdA da mInibar var mi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Can I get a room with a view?",
+      "turkish": "Manzaralı bir oda alabilir miyim?",
+      "transliteration": "MANZARALI bir oda alabilir miyim?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Where is the reception desk, please?",
+      "turkish": "Resepsiyon nerede, lütfen?",
+      "transliteration": "resepsiyon nERede lütfen?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "How do I request room service?",
+      "turkish": "Oda servisi nasıl isteyebilirim?",
+      "transliteration": "Oda sERVISI nasil isteyebilirim?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Could I have an extra pillow?",
+      "turkish": "Ekstra bir yastık alabilir miyim?",
+      "transliteration": "ekSTRa bir yastik alabilir miyim?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Is there laundry or dry cleaning?",
+      "turkish": "Çamaşır yıkama veya kuru temizleme var mı?",
+      "transliteration": "ÇAMAşir YIkama veya kuru teMIZleme var mi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Do you offer breakfast to go?",
+      "turkish": "Kahvaltı dışarı götürülebiliyor mu?",
+      "transliteration": "kahVALTI disari gotURulebiliyor mu?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Choose lessons, not labels, today.",
+      "turkish": "Bugün etiket yerine ders seç.",
+      "transliteration": "BUGÜn etiket YERİne ders SEÇ.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Reality checks beat wishful thinking.",
+      "turkish": "İstekli düşünmektense gerçeği kontrol et.",
+      "transliteration": "İsTEKli düŞÜnmektense GERÇEği konTROL et.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Let gratitude soften sharp edges.",
+      "turkish": "Minğar duy, keskinliği yumuşat.",
+      "transliteration": "MiNĞAR duy, keSKİNliği yuMUŞat.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "A brave pause can change everything.",
+      "turkish": "Cesur bir duraklama her şeyi değiştirebilir.",
+      "transliteration": "ceSUR bir duRAKLama her ŞEYİ deĞİŞtirebilir.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Focus on what you can influence.",
+      "turkish": "Etkileyebildiklerine odaklan.",
+      "transliteration": "etKIyeyebİLdiklerine oDAklan.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Your boundaries are kindness in action.",
+      "turkish": "Sınırlar koymak bir tür şefkattir.",
+      "transliteration": "SınırLAR koymak bir TÜR şefKATtir.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "When stuck, simplify the next step.",
+      "turkish": "Tıkandığında, bir sonraki adımı küçült.",
+      "transliteration": "tıKANDIğında, bir sonRAki aDİMİ KÜÇÜLT.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I can wait without worrying.",
+      "turkish": "Bekleyebilirim, endişelenmeden.",
+      "transliteration": "BeKleyeBiLirim, enDIşeLenmeDen.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "One step, then I slow down.",
+      "turkish": "Bir adım atıp, sonra yavaşlıyorum.",
+      "transliteration": "Bir aDIM aTıp, sonra yaVaşLIyoRum.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I’ll let answers arrive when ready.",
+      "turkish": "Cevaplar hazır olduğunda gelsin.",
+      "transliteration": "CEvaplar haZIR olduGUNda gelSIN.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Calm is my default choice.",
+      "turkish": "Sakinlik benim varsayılan tercihim.",
+      "transliteration": "saKINlik beNIM varSAyİLan terCIHİm.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I won’t rush my feelings.",
+      "turkish": "Hislerimi aceleye getirmeyeceğim.",
+      "transliteration": "hisLEriMi aCEleye geTirMEyeceğim.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I can pause, then try again.",
+      "turkish": "Durup, sonra tekrar deneyeceğim.",
+      "transliteration": "durup, sonra tekRAR deNeYeceğim.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "This is practice, not punishment.",
+      "turkish": "Bu bir ceza değil, pratik.",
+      "transliteration": "Bu bir JEza deĞil, PRAtik.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Hi, I m really happy to meet you.",
+      "turkish": "Merhaba, seni tanımaktan gerçekten çok mutluyum.",
+      "transliteration": "Merhaba, seni taniMAKtan gerCekten cok muTluYum.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Let me say hello properly first.",
+      "turkish": "Önce sana düzgünce merhaba diyeyim.",
+      "transliteration": "ÖNce saNa duZGünce meRhaBa diyeYim.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "You seem easy to talk to.",
+      "turkish": "Bence seninle konuşmak çok kolay.",
+      "transliteration": "BenCe seNinle koNUŞmak cok koLay.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Should I say hi or wave hello?",
+      "turkish": "Sana nasıl selam vereyim, el mi sallayayım?",
+      "transliteration": "SaNa naSIl seLaM veReyim, el mi salLLaYaYım?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Nice to meet you, I m from here.",
+      "turkish": "Tanıştığımıza sevindim, ben buradanım.",
+      "transliteration": "TaNIŞtiGıMAza sevINDim, ben buRadAnım.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "May we introduce ourselves to each other?",
+      "turkish": "Birbirimize kendimizi tanıtabilir miyiz?",
+      "transliteration": "BirbirimiZe kenDimiZi taNITaBiLir miYiz?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "How do you like it around here?",
+      "turkish": "Buraları nasıl buluyorsun?",
+      "transliteration": "BuRaLaRı naSIl buLuYuRsun?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I love weekend museum visits with friends",
+      "turkish": "Arkadaşlarımla hafta sonu müzeleri gezmeyi çok seviyorum.",
+      "transliteration": "Arkadaşlarımla hafta SONU MÜzeleri GEZMEYİ çok SEVİyorum.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I spend evenings at the theater",
+      "turkish": "Akşamları tiyatroya gitmeyi seviyorum.",
+      "transliteration": "Akşamları Tİyatroya gitMeyi SEVİyorum.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Baking cookies is my comfort ritual",
+      "turkish": "Kurabiye pişirmek benim rahatlatan ritüelim.",
+      "transliteration": "KurABİye piŞİRmek BENim raHATlaTan Rİtüelİm.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I practice watercolor when I need calm",
+      "turkish": "Sakinleşmek istediğimde suluboya çalışıyorum.",
+      "transliteration": "SAKİnleşmek İSTEDİĞİmde suLUBOYA çaLIşıyorum.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I try new recipes, slowly and proudly",
+      "turkish": "Yeni tarifler deniyorum, yavaş yavaş ama keyifle.",
+      "transliteration": "YENİ TArifler DEniyorum, yaVAŞ yaVAŞ ama KEYifle.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I enjoy journaling ideas in the morning",
+      "turkish": "Sabahları aklıma gelenleri günlüğe yazıyorum.",
+      "transliteration": "SAHahları aKLIma GELenleri günlüğe YAZıyorum.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I like learning magic tricks for fun",
+      "turkish": "Eğlence için büyü numaraları öğrenmeyi seviyorum.",
+      "transliteration": "EĞlenCE İÇİN büYÜ nuMARaları öğRENmeyi SEVİyorum.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Can I speak to the doctor now?",
+      "turkish": "Doktorla şimdi görüşebilir miyim, lütfen?",
+      "transliteration": "DokTORla ŞİMDİ görüşebilir miyim LÜtfen?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "My prescription says the wrong date.",
+      "turkish": "Reçetemde yanlış tarih yazıyor.",
+      "transliteration": "ReçetEmde yanLIŞ taRIH yaZıYOR.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "I need a refill today, please.",
+      "turkish": "Bugün ilacıma tekrar ihtiyacım var, lütfen.",
+      "transliteration": "BUgün ilAÇıma teKAR ihTIYACım var LÜtfen.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Do you have this medicine in stock?",
+      "turkish": "Bu ilacı depoda buluyor musunuz?",
+      "transliteration": "Bu ilAÇı dePOda buluYOR muSU-nuz?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "How much is the generic version?",
+      "turkish": "Muadili olan ilacın fiyatı ne kadar?",
+      "transliteration": "MUaDİli oLAN ilAcnın fiYA-Tı ne KA-dar?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Can you check interactions with my meds?",
+      "turkish": "Kullandığım ilaçlarla etkileşimi var mı?",
+      "transliteration": "KulLANdıĞım ilAÇlarla etKİ-leŞİmi var mı?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-29T00:52:02.995425"
+    },
+    {
+      "english": "Do I need a prescription for this?",
+      "turkish": "Bunun için reçete gerekiyor mu?",
+      "transliteration": "BUNun iÇin reçete geREkiyor mu?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-29T00:52:02.995425"
     }
   ],
-  "last_updated": "2026-11-28T02:12:05.725040"
+  "last_updated": "2026-11-29T00:52:02.995425"
 }
