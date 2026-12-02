@@ -24727,7 +24727,399 @@
       "transliteration": "SENde de DÜZELme olduğuna inanıyorum.",
       "category": "Hope",
       "generated_at": "2026-12-01T09:07:55.582103"
+    },
+    {
+      "english": "I agree, it sounds right.",
+      "turkish": "Katılıyorum, kulağa doğru geliyor.",
+      "transliteration": "KATILIYORUM, KULAĞA DOĞRU GELİYOR.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "That works for me, honestly.",
+      "turkish": "Bu bana uyuyor, dürüst olayım.",
+      "transliteration": "BU BANA UYUYOR, DÜRÜST OLAYIM.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I’m in, let’s decide now.",
+      "turkish": "Tamamım, hemen karar verelim.",
+      "transliteration": "TAMAMIM, HEMEN KARAR VERELİM.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Yes, I think that’s a good call.",
+      "turkish": "Evet, bence bu iyi bir karar.",
+      "transliteration": "EVET, BENCE BU İYİ BİR KARAR.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "No, I’m not on board with this.",
+      "turkish": "Hayır, buna katılmıyorum.",
+      "transliteration": "HAYIR, BUNA KATILMIYORUM.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I’m not convinced, but I’m listening.",
+      "turkish": "İkna olmadım ama dinliyorum.",
+      "transliteration": "İKNA OLMADIM AMA DİNLİYORUM.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I disagree, that feels too risky.",
+      "turkish": "Katılmıyorum, bu bana çok riskli geliyor.",
+      "transliteration": "KATILMIYORUM, BU BANA ÇOK RİSKLİ GELİYOR.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I choose gratitude, then I act.",
+      "turkish": "Önce şükür, sonra harekete geçiyorum.",
+      "transliteration": "ÖNCE şükür, SONRA harekete geçiyorum.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I speak up kindly, even quietly.",
+      "turkish": "Nazikçe, sessizce de olsa sesimi çıkarıyorum.",
+      "transliteration": "NAZİkçe, SESsizce de olSA sesimi çıkaRıYORum.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I turn doubt into one small try.",
+      "turkish": "Şüpheyi tek bir küçük denemeye çeviriyorum.",
+      "transliteration": "ŞÜpheyi TEK bir küÇük DEneMEye çeviriyorum.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "My pace is allowed to be slower.",
+      "turkish": "Tempo benim, istediğim gibi yavaşlayabilirim.",
+      "transliteration": "TEMpo beNİM, istediğim giBi YAvaşlaYabilirim.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I let silence do its healing.",
+      "turkish": "Sessizliğin iyileştirmesine izin veriyorum.",
+      "transliteration": "SESsizliğin İYİleştirMesiNE izin veriYOrum.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I celebrate effort, not just results.",
+      "turkish": "Sadece sonuca değil, emeğe de seviniyorum.",
+      "transliteration": "SaDEce SONuca deĞİL, Emeğe de seVİNİyorum.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "When I worry, I return to now.",
+      "turkish": "Endişeye kapılınca şimdiye geri dönüyorum.",
+      "transliteration": "enDIşeYE kaPılINca Şİmdiye geRi dönüyorum.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I can do this, I mean it.",
+      "turkish": "Bunu yapabilirim, ciddiyim.",
+      "transliteration": "Bunu yapabilirim, CIDDIYIM.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I will ask, even if awkward.",
+      "turkish": "Soracağım, her ne kadar zor olsa da.",
+      "transliteration": "SORGACAĞIM, HER ne kaDAR ZOR olsa da.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I won’t hide, I’ll be honest.",
+      "turkish": "Gizlenmem, dürüst olayım.",
+      "transliteration": "GİZLENMEM, DÜRÜST oLAYIM.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "One step toward my future, now.",
+      "turkish": "Şimdi geleceğime bir adım atıyorum.",
+      "transliteration": "ŞİMDİ geleceğime BİR aDIM atıYORUM.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I can handle the silence too.",
+      "turkish": "Sessizliği de taşıyabilirim.",
+      "transliteration": "SES-SİZliği de TAŞIYA-BİLİRİM.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I’ll try again, no drama.",
+      "turkish": "Tekrar denerim, fazla uzatmadan.",
+      "transliteration": "TEKRAR denerim, FAZLA uzatmadan.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Today, I choose bravery over comfort.",
+      "turkish": "Bugün konforun üstünde cesareti seçiyorum.",
+      "transliteration": "BUgün KONFORun üSTE-inde CEsaREti seÇİYORUM.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Thanks for being so reliable.",
+      "turkish": "Bu kadar güvenilir olduğun için teşekkür ederim.",
+      "transliteration": "Bu kadar GÜVENILIR olduğun için TEŞEKKÜR ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I’m grateful for your honest effort.",
+      "turkish": "Samimi çaban için şükranlarımı sunuyorum.",
+      "transliteration": "SAMIMI çaban için ŞÜKRANlarımı sunuyorum.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Thank you for covering my shift.",
+      "turkish": "Vardiyamı senin üstlenmen beni çok rahatlattı, teşekkür ederim.",
+      "transliteration": "Vardiyamı senin üstlenmen beni ÇOK rahatlattı, TEŞEKKÜR ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "You made a stressful day lighter.",
+      "turkish": "Stresli bir günü hafiflettiğin için şükran duyuyorum.",
+      "transliteration": "STRESLI bir günü hafiflettiğin için ŞÜKRAN duyuyorum.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Thank you for sharing your insight.",
+      "turkish": "İçgörünü paylaştığın için teşekkür ederim.",
+      "transliteration": "İÇGÖRÜNÜ paylaştığın için TEŞEKKÜR ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I appreciate you reminding me kindly.",
+      "turkish": "Nazikçe hatırlattığın için teşekkür ederim.",
+      "transliteration": "NAZIKÇE hatırlattığın için TEŞEKKÜR ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Thanks for listening and asking questions.",
+      "turkish": "Dinleyip soru sorduğun için gerçekten minnettarım.",
+      "transliteration": "Dinleyip soru SORDUĞUN için gerÇEKTEN minnettarım.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I stay steady, even when tempted to stop.",
+      "turkish": "Durmaya canım çekse bile istikrarımı korurum.",
+      "transliteration": "Durmaya canım çEKS E bile iSTIKrarımı koRURUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I practice until it feels normal.",
+      "turkish": "Normalleşene kadar pratik yapıyorum.",
+      "transliteration": "Nor-mAl leŞe-ne ka dar praTİK ya-PI-yoRUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I keep the promise, not the mood.",
+      "turkish": "Duyguya değil, sözüme sadık kalıyorum.",
+      "transliteration": "DUYguya de-ğil, söZÜ-me saDIK ka-LI-yoRUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I turn setbacks into next steps.",
+      "turkish": "Engelleri bir sonraki adıma çeviriyorum.",
+      "transliteration": "enGEL le-ri bir SONra ki aDIMA çe-VI-RI-yoRUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Even small effort still counts.",
+      "turkish": "Küçük çaba bile sayılır.",
+      "transliteration": "KÜ-çük ça-ba bi-le SA-yı-lır.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I finish what I started, slowly.",
+      "turkish": "Başladığımı bitiririm, yavaş yavaş.",
+      "transliteration": "baŞlaDIĞI-mı bi-Tİ-rim, YA-vaş YA-vaş.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I don’t quit mid-problem.",
+      "turkish": "Sorunun ortasında bırakmam.",
+      "transliteration": "soRUNun ORtaSIn-da bı-KA-mam.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Are there student discounts today?",
+      "turkish": "Bugün öğrenci indirimi var mı?",
+      "transliteration": "Bugün öğRENCI inDiRIMi var mı?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Can I get a price match?",
+      "turkish": "Fiyat eşleştirmesi yapıyor musunuz?",
+      "transliteration": "FiYat eşLEŞtirMeSi yaPıYor muSuNuz?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Is this the final price?",
+      "turkish": "Bu fiyat kesin mi, yoksa değişir mi?",
+      "transliteration": "Bu fiYat keSIN mi, yoksa deĞIşir mi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Do you offer installment payments?",
+      "turkish": "Taksit yapıyor musunuz?",
+      "transliteration": "TAkSiT yaPıYor muSuNuz?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Is there a membership price?",
+      "turkish": "Üyelik fiyatı var mı?",
+      "transliteration": "ÜYeLik fiYatı var mı?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Can I pay in two payments?",
+      "turkish": "İki seferde ödeyebilir miyim?",
+      "transliteration": "İki seFERde ödeyeBiLir miYim?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Is the product new or refurbished?",
+      "turkish": "Ürün sıfır mı, yenilenmiş mi?",
+      "transliteration": "ÜRün sıFIR mı, yeNİLENmiş mi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Could I trouble you for a minute?",
+      "turkish": "Bir dakikalığına rahatsız edebilir miyim?",
+      "transliteration": "Bir dakikaligina rahatsiz edebilir MIYIM?",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Thanks, that was very helpful.",
+      "turkish": "Teşekkür ederim, çok yardımcı oldun.",
+      "transliteration": "TEŞEKKÜR ederim, çok YARDIMCI oldun.",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "You’re so considerate, really.",
+      "turkish": "Gerçekten çok düşüncelisin.",
+      "transliteration": "Gerçekten çok DÜŞÜNCELİSİN.",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I appreciate you cutting the line.",
+      "turkish": "Sırayı beklememe izin verdiğin için teşekkür ederim.",
+      "transliteration": "SIRAYI beklememe izin VERDİĞİN için TEŞEKKÜR ederim.",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Could you lower the volume, please?",
+      "turkish": "Lütfen sesinizi biraz kısar mısınız?",
+      "transliteration": "LÜTFEN sesinizi biraz KISAR misiniz?",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "That’s okay, I understand.",
+      "turkish": "Sorun değil, anladım.",
+      "transliteration": "SORUN değil, ANLADIM.",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Please don’t worry about the delay.",
+      "turkish": "Gecikme için lütfen endişelenme.",
+      "transliteration": "GEÇİKME için LÜTFEN endişelenme.",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I make room to improve",
+      "turkish": "Daha fazla gelişime yer açıyorum.",
+      "transliteration": "Daha faZla geliŞime yer AÇIyorum.",
+      "category": "Growth",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I set one clear goal",
+      "turkish": "Tek bir net hedef koyuyorum.",
+      "transliteration": "TeK bir net HEdef koYu-yorum.",
+      "category": "Growth",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I practice before I feel ready",
+      "turkish": "Hazır hissetmeden önce çalışıyorum.",
+      "transliteration": "HAzır hisSetmeden ÖNce çaLIşıyorum.",
+      "category": "Growth",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I ask for help, not perfection",
+      "turkish": "Mükemmel olmak için değil, yardım istiyorum.",
+      "transliteration": "MÜkemmel olmak iÇİn deĞİl, yaRDIM isTIyorum.",
+      "category": "Growth",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I build skills during boring moments",
+      "turkish": "Sıkıcı anlarda da beceri biriktiriyorum.",
+      "transliteration": "SıKıcı anlarDa da beCeRi biRikTIriyorum.",
+      "category": "Growth",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I notice what works and repeat",
+      "turkish": "Neyi işe yaradığını görüyor, tekrarlıyorum.",
+      "transliteration": "neyi iŞe yaRadIğını gÖRÜyor, tekRARlıyorum.",
+      "category": "Growth",
+      "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "I recover quickly after setbacks",
+      "turkish": "Zor anlardan çabucak toparlanıyorum.",
+      "transliteration": "zor anlar-dan çaBUcak toPARlaNıyoRum.",
+      "category": "Growth",
+      "generated_at": "2026-12-02T15:49:40.300938"
     }
   ],
-  "last_updated": "2026-12-01T09:07:55.582103"
+  "last_updated": "2026-12-02T15:49:40.300938"
 }
