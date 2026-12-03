@@ -25119,7 +25119,399 @@
       "transliteration": "zor anlar-dan çaBUcak toPARlaNıyoRum.",
       "category": "Growth",
       "generated_at": "2026-12-02T15:49:40.300938"
+    },
+    {
+      "english": "Good news is actually good, today.",
+      "turkish": "Bugün gelen haber gerçekten güzel.",
+      "transliteration": "BuGÜn gElen hABer gerÇekten gÜzel.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I caught myself humming in public.",
+      "turkish": "Dışarıda birden kendimi mırıldanırken yakaladım.",
+      "transliteration": "DıŞAriDa birden kendimi mıRılDanırken yakALdım.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "My worries took the day off.",
+      "turkish": "Kaygılarım bugün izin aldı.",
+      "transliteration": "KaYGıLarım buGÜn İZİN alDI.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I feel proud, not stressed at all.",
+      "turkish": "Ne stres var, ne de yorgunluk, içimde gurur var.",
+      "transliteration": "Ne stRes var, ne de yorGUNluk, İÇİmde guRUR var.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I’m celebrating small moments, honestly.",
+      "turkish": "Küçük anları bile kutluyorum, gerçekten.",
+      "transliteration": "KÜçÜk anLarı biLe kutLUyoRum, gerÇekten.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "This breeze feels like a reset button.",
+      "turkish": "Bu esinti sanki her şeyi sıfırlıyor.",
+      "transliteration": "Bu eSİNti sanKi her Şeyi sıfırlIyor.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I love how today moves lightly.",
+      "turkish": "Bugün her şey hafifçe akıyor, bunu seviyorum.",
+      "transliteration": "BuGÜn her Şey hAFifçe aKıyor, buNu sevIyorum.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Learn from feedback, not from ego.",
+      "turkish": "Geri bildirimden öğren, egodan değil.",
+      "transliteration": "Geri BILdirimden öğREN, ego DAN deĞİl.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Practice one skill, daily, for 15 minutes.",
+      "turkish": "Günde 15 dakika tek bir beceri çalış.",
+      "transliteration": "GÜn de ON beş daKİka tek bir beCeri çaLIS.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Do a tiny kindness, then move on.",
+      "turkish": "Küçük bir iyilik yap, sonra devam et.",
+      "transliteration": "KÜçük bir iYİlik yap, SONra deVAM et.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Clean one digital mess, now.",
+      "turkish": "Şimdi bir dijital karmaşayı toparla.",
+      "transliteration": "Şİmdi bir diJİtal karMAŞAyi topARla.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Strengthen your focus, turn off one tab.",
+      "turkish": "Odakını güçlendir, bir sekmeyi kapat.",
+      "transliteration": "ODAKını güçLENdir, bir SEKmeye yi kapAT.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Say what you mean, kindly and clear.",
+      "turkish": "Neyi kastettiğini söyle, nazikçe ve net.",
+      "transliteration": "NEyi kasTETtiğini söyle, NAZİkçe ve net.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Make a decision, then stop rethinking.",
+      "turkish": "Karar ver, sonra düşünmeyi bırak.",
+      "transliteration": "KaRAR ver, sonRA düŞÜnMEyi bıRAK.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I’m so touched by your message",
+      "turkish": "Mesajın beni gerçekten duygulandırdı.",
+      "transliteration": "Mesajin BENi gercekten DUYGULANDIRDI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I feel at peace with myself",
+      "turkish": "Kendimle barışık hissediyorum, içim sakin.",
+      "transliteration": "KENDiMLE barisik HIssediyorum, icim SAKiN.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I’m worried something’s going wrong",
+      "turkish": "Bir şeylerin ters gideceğinden endişeleniyorum.",
+      "transliteration": "Bir SEYlerin ters giDECEginden enDISELENiYORUM.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I feel embarrassed when I forget names",
+      "turkish": "İsimleri unutunca utanıyorum.",
+      "transliteration": "iSIMleri UNUtunca UTANIYORUM.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I’m relieved I didn’t miss it",
+      "turkish": "Kaçırmadığım için içim rahatladı.",
+      "transliteration": "KACIRmadigim icin icim RAhatLADI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I get defensive when I’m questioned",
+      "turkish": "Sorgulanınca kendimi savunur gibi oluyorum.",
+      "transliteration": "SORGULANINCA KENDimi saVUNUR gibi OLUYORUM.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "That smell instantly brings back memories",
+      "turkish": "O koku hemen eski anılarıma götürüyor beni.",
+      "transliteration": "O KOKU heMEN eski aNIlarima GOTURUYOR beni.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Hey, I just arrived. Call me?",
+      "turkish": "Merhaba, birazdan vardım, beni ara mısın?",
+      "transliteration": "Merhaba, birazdan VARDIM, beni ARA mısın?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I need to reach you about delivery.",
+      "turkish": "Teslimatla ilgili sana ulaşmam lazım.",
+      "transliteration": "Teslimatla ilgili SANA ULAŞmam LAZIM.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Could you confirm you got my text?",
+      "turkish": "Mesajımı gördün mü, onaylar mısın?",
+      "transliteration": "MESAJIMI gördün mü, ONAYLAR mısın?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Sorry, wrong number. My mistake.",
+      "turkish": "Üzgünüm, yanlış numara. Hata bende.",
+      "transliteration": "ÜZGÜNÜM, yanlış NUMARA. Hata BENDEn.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Are you driving right now? Text me.",
+      "turkish": "Şu an araba kullanıyor musun, mesaj at?",
+      "transliteration": "Şu AN araba KULLANIYOR musun, mesaj AT?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I want to check in, quick question.",
+      "turkish": "Bir kontrol edeyim, kısa bir şey soracağım.",
+      "transliteration": "Bir KONTROL EDEYİM, KISA bir ŞEY soracağım.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Can you call me after lunch?",
+      "turkish": "Öğle yemeğinden sonra beni arar mısın?",
+      "transliteration": "ÖĞLE yemeğinden SONRA beni ARAR mısın?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I want to pay my bill",
+      "turkish": "Faturamı ödemek istiyorum, lütfen.",
+      "transliteration": "FaTuRaMı ödeMek isTIyoRum, LÜtFen.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Can I pay by bank transfer",
+      "turkish": "Banka havalesiyle ödeyebilir miyim?",
+      "transliteration": "BanKa haVaLesiyle ÖdeyeBiLir miYim?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "How do I top up my card",
+      "turkish": "Kartımı nasıl yükleyebilirim?",
+      "transliteration": "KarTımı NA-sıl YÜkleyenBiLirim?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "What is the limit for cash",
+      "turkish": "Günlük nakit çekim limitim nedir?",
+      "transliteration": "GÜnLÜK NAkit çeKİM LImiM neDIR?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Is there a fee for balance check",
+      "turkish": "Bakiye sorgulama için ücret alınıyor mu?",
+      "transliteration": "BaKİye sorGuLaMa iÇİN Ücret aLıNıyor mu?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I need to update my phone number",
+      "turkish": "Telefon numaramı güncelleyebilir misiniz?",
+      "transliteration": "TeLeFon nuMaRaMı GÜncelleyeBiLir miSiNiz?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I want to apply for a credit card",
+      "turkish": "Kredi kartı başvurusu yapabilir miyim?",
+      "transliteration": "KreDi KarTı başVuRuSu YaPaBiLir miYim?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "We roast chestnuts in winter.",
+      "turkish": "Kışın kestane közleriz, birlikte.",
+      "transliteration": "Kışın KESTANE közleriz, BİRLİKTE.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "We hang a nazar charm for protection.",
+      "turkish": "Evimize nazar boncuğu asarız, olsun diye.",
+      "transliteration": "Evimize NAZAR boncuğu asarız, OLSUN diye.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Before dinner, we set the table together.",
+      "turkish": "Akşam yemeğinden önce sofrayı birlikte kurarız.",
+      "transliteration": "AKŞAM yemeğinden ÖNCE sofrayı BİRLİKTE kurarız.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "We toast with şerefe, then keep it friendly.",
+      "turkish": "Şerefe deriz, sonra kahkahalar gelir.",
+      "transliteration": "ŞEREFE deriz, sonra kahkahalar GELİR.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "When a baby arrives, we celebrate right away.",
+      "turkish": "Bebek dünyaya gelince, hemen kutlarız.",
+      "transliteration": "BEBEK dünyaya gelince, hemen KUTLARIZ.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "On New Year’s, we share wishes early.",
+      "turkish": "Yılbaşı sabahı iyi dileklerimizi paylaşırız.",
+      "transliteration": "YILBAŞI SABAHI iyi DİLEKlerimizi PAYLAŞIRIZ.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "We make long sohbet after tea.",
+      "turkish": "Çayın ardından uzun sohbet ederiz.",
+      "transliteration": "Çayın ARDINDAN UZUN sohbet EDERİZ.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I’m calling to get answers fast.",
+      "turkish": "Hızlı cevap almak için arıyorum.",
+      "transliteration": "HIZLİ cevap almak İÇİN arıyorum.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I’m here to solve the issue calmly.",
+      "turkish": "Sorunu sakince çözmek için buradayım.",
+      "transliteration": "Sorunu SAKİNCE çözmek İÇİN buradayım.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "My purpose is to make it clear.",
+      "turkish": "Bunu netleştirmek amacım.",
+      "transliteration": "Bunu NETLEŞTİRMEK AMACIM.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I want to confirm the exact date.",
+      "turkish": "Tam tarihi teyit etmek istiyorum.",
+      "transliteration": "Tam TARİHİ TEYİT etmek İSTİyorum.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I’m reaching out to avoid misunderstandings.",
+      "turkish": "Yanlış anlaşılmaları önlemek için iletişime geçiyorum.",
+      "transliteration": "yanlış ANLAŞILMALARI önlemek İÇİN iletişime geçiyorum.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I came to request a small change.",
+      "turkish": "Küçük bir değişiklik rica etmeye geldim.",
+      "transliteration": "Küçük bir DEĞİŞİKLİK rİCA etmeye geldim.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I’m asking to check what’s included.",
+      "turkish": "Nelerin dahil olduğunu kontrol edelim mi, diye soruyorum.",
+      "transliteration": "Nelerin DAHİL olduğunu KONROL edelim mi diye soruYorum.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I’m here, no questions asked.",
+      "turkish": "Buradayım, hiçbir şey sormadan.",
+      "transliteration": "BURAdayım, HİÇbir şey sormadan.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Let’s celebrate the small wins.",
+      "turkish": "Küçük zaferleri de birlikte kutlayalım.",
+      "transliteration": "KÜÇük ZAferleri de Bİrlikte KU-talayalım.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "You always know what to say.",
+      "turkish": "Ne diyeceğini her zaman biliyorsun.",
+      "transliteration": "NE diyeceğini HER zaman Bİliyorsun.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "You make plans feel easy.",
+      "turkish": "Plan yapmak seninle çok kolaylaşıyor.",
+      "transliteration": "PLAN yapmak SEninle ÇOK kolayaşıyor.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "Text me when you’re free.",
+      "turkish": "Senden haber almak isterim, müsaitken yaz.",
+      "transliteration": "SENden haber almak İSTERİM, MÜsaitken YAZ.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "I trust your judgment, honestly.",
+      "turkish": "Açık konuşayım, kararlarına güveniyorum.",
+      "transliteration": "AÇIK konuşayım, KArarlarına GÜveniyorum.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T20:21:08.873266"
+    },
+    {
+      "english": "We can disagree, still be good.",
+      "turkish": "Farklı düşünsek bile, birbirimize iyiyiz.",
+      "transliteration": "FARklı DÜşünsek bile, birbirimize İYİyiz.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T20:21:08.873266"
     }
   ],
-  "last_updated": "2026-12-02T15:49:40.300938"
+  "last_updated": "2026-12-03T20:21:08.873266"
 }
